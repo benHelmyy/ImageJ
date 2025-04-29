@@ -1,4 +1,4 @@
-# UniversalMusicPlayer
+# ImageJ
 
 
 ### Before:
